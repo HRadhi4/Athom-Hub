@@ -2,6 +2,10 @@
 
 Every version of Athom Hub, newest first. Install or update from HACS, or copy the `custom_components/athom_hub` folder and restart Home Assistant.
 
+
+## Next
+
+- **Roost icons:** the Athom Hub page is drawn with the Roost icon pack (thin lines), so it looks the same as Roost Cards and Roost Builder. It comes with the page, nothing to install. Brand pictures (Netflix, YouTube) and numbers stay as they were.
 ## 0.8.1 — 2026-11-19
 - **A broken air conditioner code table can no longer stop the Athom Hub page from opening.** Code tables in a backup file get the same checks as a fresh SmartIR file; a table that fails them is left out (the remote and its buttons still come back). Tables already saved are checked the same way when Athom Hub starts.
 

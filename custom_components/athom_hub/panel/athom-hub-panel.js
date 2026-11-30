@@ -1,4 +1,6 @@
 // Athom Hub page. A plain web component: no build step, no outside files.
+// Its icons are drawn from the Roost icon pack (roost-icons.js, beside this file).
+import { swapIcons } from "./roost-icons.js";
 // Rules it follows: text is never cut off, a short summary comes first and the
 // details open on tap, and it follows Home Assistant's light or dark mode.
 
@@ -148,7 +150,7 @@ details summary{cursor:pointer;color:var(--tx2);font-size:14px;padding:10px 0;li
 class AthomHubPanel extends HTMLElement {
   constructor() {
     super();
-    this.attachShadow({ mode: "open" });
+    swapIcons(this.attachShadow({ mode: "open" }));
     this.s = { tab: "remotes", data: null, err: "", open: {}, remote: null, edit: false, sheet: null, bl: null, test: {} };
   }
 
