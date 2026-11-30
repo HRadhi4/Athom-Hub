@@ -3,7 +3,7 @@
 Every version of Athom Hub, newest first. Install or update from HACS, or copy the `custom_components/athom_hub` folder and restart Home Assistant.
 
 
-## Next
+## 0.8.2 — 2026-11-30
 
 - **Roost icons:** the Athom Hub page is drawn with the Roost icon pack (thin lines), so it looks the same as Roost Cards and Roost Builder. It comes with the page, nothing to install. Brand pictures (Netflix, YouTube) and numbers stay as they were.
 ## 0.8.1 — 2026-11-19
